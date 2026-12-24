@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ZARA – THE SILK HOUSE</title>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#f1e4cf;--panel:#e6d2b2;--ink:#3b2416;--gold:#9a7434}
+@media (prefers-color-scheme:dark){:root{color-scheme:dark;--bg:#241a12;--panel:#35271a;--ink:#f3e7d3;--gold:#d2ad6a}}
+.sh,.sh *{box-sizing:border-box;margin:0;padding:0}
+body{margin:0}
+.sh{background:var(--bg);color:var(--ink);font:500 1.25rem/1.6 'Cormorant Garamond',Garamond,serif}
+.sh-profile{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:clamp(2rem,6vw,5rem);align-items:center;max-width:68rem;margin:auto;padding:clamp(3rem,8vw,6rem) 1.5rem}
+.sh-photo{aspect-ratio:3/4;border:1px solid var(--gold);border-radius:999px 999px 0 0;padding:.75rem}
+.sh-photo div,.sh-photo img{width:100%;height:100%;border-radius:inherit;background:var(--panel);object-fit:cover}
+.sh-photo div{display:grid;place-items:center;font-style:italic}
+.sh h2{font-size:clamp(3rem,8vw,5.5rem);font-weight:400;line-height:1}
+.sh-role{font-style:italic;font-size:1.5rem;margin-top:.5rem}
+.sh-rule{width:6rem;height:1px;background:var(--gold);margin:1.5rem 0}
+.sh p+p{margin-top:1rem}
+.sh address{font-style:normal;margin:1.5rem 0;overflow-wrap:anywhere}
+.sh a{color:inherit}
+.sh .sh-btn{display:inline-block;background:var(--ink);color:var(--bg);padding:.8rem 2.5rem;text-decoration:none;border:1px solid var(--gold);outline:1px solid var(--gold);outline-offset:4px}
+.sh a:focus-visible{outline:3px solid var(--gold);outline-offset:4px}
+.sh footer{border-top:1px solid var(--gold);text-align:center;padding:3rem 1.5rem;overflow-wrap:anywhere}
+.sh-brand{font-size:1.8rem;letter-spacing:.08em}
+.sh-social{display:flex;justify-content:center;gap:1rem;margin-top:1.5rem}
+.sh-social a{width:2.75rem;height:2.75rem;border:1px solid var(--gold);border-radius:50%;display:grid;place-items:center}
+.sh svg{width:1.25rem;height:1.25rem;fill:none;stroke:currentColor;stroke-width:1.6}
+@media (max-width:700px){.sh-profile{grid-template-columns:1fr;text-align:center}.sh-photo{width:100%;max-width:20rem;margin:auto}.sh-rule{margin:1.5rem auto}}
+.sh-hero{text-align:center;padding:3rem 1.5rem}.sh-hero img{border-radius:50%}.sh h1{font-size:clamp(2.5rem,8vw,5rem);font-weight:500;line-height:1.1;margin-top:1.5rem}
+.sh-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1rem;max-width:68rem;margin:auto;padding:0 1.5rem}.sh .sh-grid img{display:block;width:100%;height:28rem;object-fit:cover;object-position:top}.sh .sh-grid .wide{grid-column:1/-1;height:14rem;object-position:center}
+@media (max-width:700px){.sh-grid{grid-template-columns:1fr}.sh .sh-grid img{height:auto}}
+</style>
+</head>
+<body>
+<div class="sh">
+  <header class="sh-hero"><img src="images/logo.png" alt="ZARA logo" width="200" height="200"><h1>The Art of Elegance</h1><p>Timeless style. Effortless grace.</p></header>
+  <section class="sh-grid" aria-label="Collection">
+    <img src="images/slip-dress.jpg" alt="Champagne satin slip dress">
+    <img src="images/satin-gown.jpg" alt="Flowing satin gown with sash">
+    <img src="images/evening-gown.jpg" alt="Gold evening gown with lace train">
+    <img class="wide" src="images/satin-fabric.jpg" alt="Satin fabric close-up">
+  </section>
+  <section class="sh-profile" id="isha-singh" aria-labelledby="isha-name">
+    <div class="sh-photo">
+      <!-- Replace this div with: <img src="isha.jpg" alt="Portrait of Isha Singh"> -->
+      <div>Portrait of Isha Singh</div>
+    </div>
+    <div>
+      <h2 id="isha-name">Isha Singh</h2>
+      <p class="sh-role">Brand Representative, ZARA – THE SILK HOUSE</p>
+      <div class="sh-rule"></div>
+      <p>Meet Isha Singh, an important part of ZARA – THE SILK HOUSE, based in Mumbai.</p>
+      <p>As the brand’s representative, Isha is your point of contact for the house and its vision of timeless style and effortless grace.</p>
+      <address>Email: <a href="mailto:singh.isha@dlhhcop.org">singh.isha@dlhhcop.org</a><br>Location: Mumbai, Maharashtra, India</address>
+      <a class="sh-btn" href="mailto:singh.isha@dlhhcop.org?subject=Enquiry%20for%20ZARA%20%E2%80%93%20THE%20SILK%20HOUSE">Contact Me</a>
+    </div>
+  </section>
+  <footer>
+    <p class="sh-brand">ZARA – THE SILK HOUSE</p>
+    <p>Brand Representative: Isha Singh<br>Mumbai, Maharashtra, India<br>Email: <a href="mailto:singh.isha@dlhhcop.org">singh.isha@dlhhcop.org</a></p>
+    <!-- Replace each # with your profile link -->
+    <div class="sh-social">
+      <a href="#" aria-label="Instagram"><svg viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17" cy="7" r=".5"/></svg></a>
+      <a href="#" aria-label="Pinterest"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M8 21l4-11M9 14c4 3 8 0 7-4s-9-4-8 2"/></svg></a>
+      <a href="#" aria-label="Facebook"><svg viewBox="0 0 24 24"><path d="M15 3h-1a4 4 0 0 0-4 4v14M7 12h8"/></svg></a>
+      <a href="#" aria-label="LinkedIn"><svg viewBox="0 0 24 24"><path d="M5 10v10M5 5v1M11 20V10M11 14c0-5 8-5 8 0v6"/></svg></a>
+    </div>
+  </footer>
+</div>
+</body>
+</html>
